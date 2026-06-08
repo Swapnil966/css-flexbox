@@ -47,14 +47,15 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
+  justify-content: flex-start;
 }
 
 .username {
-  margin: 0;
+  margin: 0px;
 }
 
 .name {
-  margin: 0;
+  margin: 0px;
 }
 
 .otherDetails {
@@ -70,6 +71,105 @@
 }
 
 .story {
-  border: 1px solid black;
+  border: none;
   padding-left: 330px;
+}
+
+.storyImage {
+  border-radius: 50%;
+  border: 4px solid rgb(228, 227, 230);
+  width: 8%;
+}
+
+.postIcons {
+  height: 40px;
+  border: none;
+  margin-left: 500px;
+  margin-top: 50px;
+  width: 500px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.icons {
+  color: rgb(151, 151, 151);
+}
+
+.posts {
+  margin-left: 300px;
+  position: relative;
+  border: none;
+}
+
+.seeMorePosts {
+  height: 50px;
+  width: 260px;
+  background-color: rgb(254, 255, 254);
+  border: 1px solid black;
+  border-radius: 40px;
+  font-weight: bold;
+  position: absolute;
+  bottom: 50px;
+  left: 410px;
+  padding: 15px 10px;
+}
+
+.relatedAcc {
+  margin-left: 300px;
+  margin-top: 10px;
+  color: rgb(130, 120, 108);
+}
+
+.relatedAccounts {
+  display: flex;
+  gap: 10px;
+  border: none;
+  margin-left: 300px;
+  height: 200px;
+}
+
+.accounts {
+  width: 150px;
+  border: 2px solid rgb(226, 227, 230);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.relatedAccountsImage {
+  width: 60px;
+  border-radius: 50%;
+  margin-top: 20px;
+  margin-left: 40px;
+}
+
+.username2 {
+  margin-left: 27px;
+  margin-bottom: 2px;
+}
+
+.relatedName {
+  margin-left: 27px;
+  margin-top: 2px;
+  margin-bottom: 0px;
+}
+
+.trumpAndRagaImage {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-top: 20px;
+  margin-left: 40px;
+}
+
+.followButton {
+  margin-left: 35px;
+  margin-top: 0px;
+  width: 70px;
+  height: 30px;
+  background-color: rgb(241, 242, 246);
+  border-radius: 5px;
+  border: 1px solid rgb(241, 242, 246);
+  font-weight: bold;
 }
